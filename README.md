@@ -40,3 +40,21 @@ I help businesses and international clients build, grow, and support their onlin
 - 📸 Instagram: [instagram.com/mdalaminwp](https://www.instagram.com/mdalaminwp/)
 
 ✨ Open to freelance projects and remote opportunities worldwide. Let's build something professional together!
+
+## 🎨 Portfolio Showcase
+
+Selected portfolio work — view each item on Freelancer:
+
+- [Brand Golpo IT Website](https://www.freelancer.com/portfolio-items/13828495-brand-golpo-it-website) — live site: [brand-golpo.vercel.app](https://brand-golpo.vercel.app)
+- [E-commerce Store Design](https://www.freelancer.com/portfolio-items/13828500-e-commerce-store-design)
+- [Business Website Design](https://www.freelancer.com/portfolio-items/13828506-business-website-design)
+- [Landing Page Design](https://www.freelancer.com/portfolio-items/13828510-landing-page-design)
+- [Digital Marketing Campaign](https://www.freelancer.com/portfolio-items/13828512-digital-marketing-campaign)
+- [Logo & Brand Identity](https://www.freelancer.com/portfolio-items/13828516-logo-brand-identity)
+- [Motion Ads Design](https://www.freelancer.com/portfolio-items/13828519-motion-ads-design)
+- [Android App UI Design](https://www.freelancer.com/portfolio-items/13828524-android-app-ui-design)
+- [Md. Al Amin Personal Portfolio Site](https://www.freelancer.com/portfolio-items/13828482-md-al-amin-personal-portfolio-site)
+- [Brand Golpo Digital Services Website](https://www.freelancer.com/portfolio-items/13828477-brand-golpo-digital-services-website)
+- [Pochonderhaat E-commerce Marketplace](https://www.freelancer.com/portfolio-items/13828465-pochonderhaat-e-commerce-marketplace)
+
+🔗 Freelancer profile: https://www.freelancer.com/u/mdalaminwp
