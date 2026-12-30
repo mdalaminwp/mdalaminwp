@@ -1,32 +1,42 @@
 # Md. Al Amin
 
-## 🌐 WordPress & E-commerce Developer | 📈 Digital Marketing | 🛠️ IT Support
+## 🌐 WordPress & E-commerce Developer | 📈 Digital Marketing
 
 📍 Lalmonirhat, Bangladesh · 🌍 Available for remote work worldwide
 
 I help businesses and international clients build, grow, and support their online presence — from professional websites and e-commerce stores to digital marketing and reliable IT support.
 
 ### 💼 Services
-
 - 🌐 **WordPress & WooCommerce** — business websites, e-commerce stores, customization, and maintenance
 - 💻 **Web Design & Development** — HTML, CSS, JavaScript, and PHP
 - 📈 **Digital Marketing & SEO** — helping brands get found and grow online
 - 🎨 **Graphic Design** — clean, professional visuals for web and marketing
 - 🛠️ **IT Support** — practical technical support and troubleshooting
 
-### 👑 Owner
+### 🛠️ Skills
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white) ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
+🌐 WordPress · 🛒 WooCommerce · 💻 HTML · 🎨 CSS · ⚡ JavaScript · 🐘 PHP · 🖥️ Web Design · 📈 Digital Marketing · 🎨 Graphic Design · 🛠️ Technical Support
+
+### 👑 Owner
 - **Pochonderhaat** — multi-vendor marketplace *(Jan 2026 – Present)*
 - **Brand Golpo** — digital services *(Sep 2026 – Present)*
 
-### 📬 Contact
+### 🎓 Education
+- **Alim** — Bangladesh Madrasah Education Board *(2022)*
+- **Fazil** — Islamic Arabic University *(Result Awaited)*
 
-- 📧 Email: [cont.mdalamin@gmail.com](mailto:cont.mdalamin@gmail.com)
+### 🏆 Certifications
+- **NSDA IT Support Service Level 3** — National Skills Development Authority (NSDA)
+- **NSDA Digital Marketing Level 3** — National Skills Development Authority (NSDA)
+- **NSDA Graphic Design Level 3** — National Skills Development Authority (NSDA)
+
+### 📬 Contact
+- 📧 Email: cont.mdalamin@gmail.com
 - 📱 WhatsApp: [+8801834134066](https://wa.me/8801834134066)
 - 💼 LinkedIn: [linkedin.com/in/mdalaminwp](https://www.linkedin.com/in/mdalaminwp/)
+- 🧑‍💻 Freelancer: [freelancer.com/u/mdalaminwp](https://www.freelancer.com/u/mdalaminwp)
 - 📘 Facebook: [facebook.com/mdalamin.webdev](https://www.facebook.com/mdalamin.webdev/)
 - 📸 Instagram: [instagram.com/mdalaminwp](https://www.instagram.com/mdalaminwp/)
 
----
-
-✨ Open to freelance projects and remote opportunities worldwide. Let's build something professional for your business.
+✨ Open to freelance projects and remote opportunities worldwide. Let's build something professional together!
