@@ -43,18 +43,19 @@ I help businesses and international clients build, grow, and support their onlin
 
 ## 🎨 Portfolio Showcase
 
-Selected portfolio work — view each item on Freelancer:
 
-- [Brand Golpo IT Website](https://www.freelancer.com/portfolio-items/13828495-brand-golpo-it-website) — live site: [brand-golpo.vercel.app](https://brand-golpo.vercel.app)
-- [E-commerce Store Design](https://www.freelancer.com/portfolio-items/13828500-e-commerce-store-design)
-- [Business Website Design](https://www.freelancer.com/portfolio-items/13828506-business-website-design)
-- [Landing Page Design](https://www.freelancer.com/portfolio-items/13828510-landing-page-design)
-- [Digital Marketing Campaign](https://www.freelancer.com/portfolio-items/13828512-digital-marketing-campaign)
-- [Logo & Brand Identity](https://www.freelancer.com/portfolio-items/13828516-logo-brand-identity)
-- [Motion Ads Design](https://www.freelancer.com/portfolio-items/13828519-motion-ads-design)
-- [Android App UI Design](https://www.freelancer.com/portfolio-items/13828524-android-app-ui-design)
-- [Md. Al Amin Personal Portfolio Site](https://www.freelancer.com/portfolio-items/13828482-md-al-amin-personal-portfolio-site)
-- [Brand Golpo Digital Services Website](https://www.freelancer.com/portfolio-items/13828477-brand-golpo-digital-services-website)
-- [Pochonderhaat E-commerce Marketplace](https://www.freelancer.com/portfolio-items/13828465-pochonderhaat-e-commerce-marketplace)
+- [All Portfolio Websites](https://mdalaminwp.github.io/portfolio-websites/)
+- [Md. Al Amin Personal Portfolio Site](https://mdalaminwp.github.io/portfolio-websites/personal-portfolio.html)
+- [Pochonderhaat E-commerce Marketplace](https://mdalaminwp.github.io/portfolio-websites/pochonderhaat.html)
+- [Brand Golpo IT Website](https://mdalaminwp.github.io/portfolio-websites/brand-golpo.html) — also live at [brand-golpo.vercel.app](https://brand-golpo.vercel.app)
+- [Brand Golpo Digital Services Website](https://mdalaminwp.github.io/portfolio-websites/brand-golpo.html) — also live at [brand-golpo.vercel.app](https://brand-golpo.vercel.app)
+- [E-commerce Store Design](https://mdalaminwp.github.io/portfolio-websites/ecommerce-store.html)
+- [Business Website Design](https://mdalaminwp.github.io/portfolio-websites/business-website.html)
+- [Landing Page Design](https://mdalaminwp.github.io/portfolio-websites/landing-page.html)
+- [Digital Marketing Campaign](https://mdalaminwp.github.io/portfolio-websites/digital-marketing.html)
+- [Logo & Brand Identity](https://mdalaminwp.github.io/portfolio-websites/graphic-design.html)
+- [Motion Ads Design](https://mdalaminwp.github.io/portfolio-websites/motion-ads.html)
+- [Android App UI Design](https://mdalaminwp.github.io/portfolio-websites/android-app.html)
+- [Restaurant Website Design](https://mdalaminwp.github.io/portfolio-websites/restaurant-website.html)
 
 🔗 Freelancer profile: https://www.freelancer.com/u/mdalaminwp
