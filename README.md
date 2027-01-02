@@ -58,5 +58,7 @@ I help businesses and international clients build, grow, and support their onlin
 - [Android App UI Design](https://mdalaminwp.github.io/portfolio-websites/android-app.html)
 - [Restaurant Website Design](https://mdalaminwp.github.io/portfolio-websites/restaurant-website.html)
 - [Real Estate Website Design](https://mdalaminwp.github.io/portfolio-websites/real-estate-website.html)
+-  [Dental Clinic Website Design — BrightSmile Dental Studio](https://mdalaminwp.github.io/portfolio-websites/dental-clinic-website.html)
+
 
 🔗 Freelancer profile: https://www.freelancer.com/u/mdalaminwp
